@@ -115,5 +115,5 @@ Feel free to reach out to discuss my projects or
 professional opportunities.
 
 - [Email](rsvp2logan@gmail.com)
-- [GitHub]()
-- [LinkedIn]()
+- [GitHub](https://github.com/LoganAmar)
+- [LinkedIn](https://www.linkedin.com/in/logan-amar/)
