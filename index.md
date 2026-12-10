@@ -42,6 +42,10 @@ A processor design that executes instructions within a
 single clock cycle. This project explores computer 
 architecture, datapath design, and control logic.
 
+![Processor Datapath](SCP.jpg)
+
+*Figure 1: Single-cycle processor datapath.*
+
 ### Problem
 
 Design a processor capable of executing instructions 
@@ -65,18 +69,16 @@ computer architecture concepts to a functional system.
 This project demonstrates my understanding of processor 
 architecture, digital logic, and hardware design.
 
-### Next Steps
-
-- Add processor diagrams.
-- Include source code and simulation results.
-- Document the testing and verification process.
-
 ---
 
 ## JavaFX Image Manipulator
 
 A Java application that provides a graphical user 
 interface for manipulating and processing images.
+
+![JavaFX Application](lab3.png)
+
+*Figure 3: Image manipulator graphical user interface.*
 
 ### Problem
 
@@ -100,12 +102,6 @@ functionality, and graphical user interface design.
 This project demonstrates my skills in Java, 
 object-oriented programming, and user interface 
 development.
-
-### Next Steps
-
-- Add screenshots of the application.
-- Include a link to the source code.
-- Document image manipulation features.
 
 ---
 
